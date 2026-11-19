@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import '../globals.css';
 import Logo from './Logo';
+import Image from 'next/image';
 
 export default function Navigation() {
   const pathname = usePathname(); 
@@ -27,7 +28,8 @@ export default function Navigation() {
       </div>
 
       {/* Center Logo */}
-      <Logo></Logo>
+      {/* <Logo></Logo> */}
+      <Link className='hover' href="/"><Image src="/dice.svg" height={100} width={100} alt="dice logo"/></Link>
 
       {/* Right Side Links */}
       <div className="flex-center-spacebetween links-right">

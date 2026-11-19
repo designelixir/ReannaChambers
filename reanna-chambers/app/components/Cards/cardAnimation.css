@@ -51,7 +51,7 @@
 
 
 .playing-card-center {height: 70%;}
-.playing-card p {font-size: clamp(14px, 4vw, 36px); font-weight: 600; line-height: 2.5rem; padding: 0;}
+.playing-card p {font-size: clamp(14px, 4vw, 32px); font-weight: 600; line-height: 2.5rem; padding: 0;}
 
 
 @keyframes wobble {

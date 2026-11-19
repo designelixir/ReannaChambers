@@ -111,23 +111,6 @@ export default function ClientList() {
           <p>No clients found in this category.</p>
         )}
       </div>
-      <style jsx>{`
-        .client-card { margin: 0.5%; padding:  15px;}
-        .client-tag {padding: 7px 5px 0; font-size: 14px; margin: 2px;}
-        .client-tag:not(:last-child)::after {content: ", ";}
-
-        .client-tag:hover {text-decoration: underline;}
-        .engraved-box { border: 1px solid rgba(176, 148, 109, 0.15);}
-        .engraved-box:hover {border: 1px solid rgba(176, 148, 109, 0.75);}
-        .active-tag {background: var(--off-black); color: white;}
-
-        @media screen and (max-width: 850px) {
-        .client-list-header {flex-direction: column; align-items: flex-start;}
-        .client-list-header h2 {margin-bottom: 35px}
-        .client-card {padding: 10px}
-        .client-card p {font-size: 16px;}
-        }
-      `}</style>
     </div>
   );
 }

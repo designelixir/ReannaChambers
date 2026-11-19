@@ -16,9 +16,9 @@ export default function Footer({ dark = false }: FooterProps) {
         <Link href="https://www.youtube.com/@reannasea" target="_blank" className="flex-center-start no-flex-grow no-link-styling">
         <span className={`icon-youtube social-icon ${dark ? "white-text-glow" : "black-text-glow"}`}></span>
         </Link>
-        <Link href="https://foundation.app/@reanna" target="_blank" className="flex-center-start no-flex-grow no-link-styling">
+        {/* <Link href="https://foundation.app/@reanna" target="_blank" className="flex-center-start no-flex-grow no-link-styling">
         <span className={`icon-foundations social-icon ${dark ? "white-text-glow" : "black-text-glow"}`}></span>
-        </Link>
+        </Link> */}
       </div>
       <p style={{fontSize: '14px'}} className={`margin-bottom modern-font ${dark ? "white-text white-text-glow" : "black-text black-text-glow"}`}>Copyright &copy; Reanna Chambers, 2025</p>
       <Link className={`no-link-styling modern-font ${dark ? "white-text white-text-glow" : "black-text black-text-glow"}`} style={{opacity: '0.5', fontSize: '8px'}} href="https://designelixir.studio">

@@ -9,7 +9,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       id: "card1",
       title: "Itzcalli Marie",
       mainImage: "photography/ItzcalliMarie/ItzcalliMarie-3.jpg",
-      className: "wide-card",
+      className: "tall-card",
       columnLayout:
       <div className="mason-grid">
           <img src="photography/ItzcalliMarie/ItzcalliMarie-3.jpg" className="mason-1 mason-item" alt="Itzcalli Marie Photo 3"></img>
@@ -107,13 +107,6 @@ import { ProjectData } from "../components/Cards/ProjectCard";
           </div>
           
         </div>
-        
-        
-        
-        
-        
-        
-
       </div>
     },
     {
@@ -548,6 +541,40 @@ import { ProjectData } from "../components/Cards/ProjectCard";
           <img src="photography/Murals/Murals-24.jpg" className="mason-1 mason-item" alt="Murals Photo 24"/>
           </div>
         </div>
+      </div>
+    },
+    {
+      id: "card17",
+      title: "Marie Louise",
+      mainImage: "photography/MarieLouise/Marie.JPG",
+      className: "wide-card",
+      columnLayout:
+      <div className="mason-grid">
+          <img src="photography/MarieLouise/Marie.JPG" className="mason-1 mason-item" alt="Marie Louise main photo"></img>
+          <div className="mason-inner-container">
+            <img src="photography/MarieLouise/000008.JPG" className="mason-2 mason-item" alt="Marie Louise photo 2"></img>
+            <img src="photography/MarieLouise/000009.JPG" className="mason-2 mason-item" alt="Marie Louise photo 3"></img>
+          </div>
+          <img src="photography/MarieLouise/000010.JPG" className="mason-1 mason-item" alt="Marie Louise photo 4"></img>
+          <div className="mason-inner-container">
+            <img src="photography/MarieLouise/000021.JPG" className="mason-2 mason-item" alt="Marie Louise photo 5"></img>
+            <img src="photography/MarieLouise/000013.JPG" className="mason-2 mason-item" alt="Marie Louise photo 6"></img>
+          </div>
+          <img src="photography/MarieLouise/000014.JPG" className="mason-1 mason-item" alt="Marie Louise photo 4"></img>
+          <div className="mason-inner-container">
+            <img src="photography/MarieLouise/000016.JPG" className="mason-2 mason-item" alt="Marie Louise photo 5"></img>
+            <img src="photography/MarieLouise/000011.JPG" className="mason-2 mason-item" alt="Marie Louise photo 6"></img>
+          </div>
+          <div className="mason-inner-container">
+            <img src="photography/MarieLouise/000023.JPG" className="mason-2 mason-item" alt="Marie Louise photo 5"></img>
+            <img src="photography/MarieLouise/000024.JPG" className="mason-2 mason-item" alt="Marie Louise photo 6"></img>
+          </div>
+          <img src="photography/MarieLouise/000025.JPG" className="mason-1 mason-item" alt="Marie Louise photo 4"></img>
+          <div className="mason-inner-container">
+            <img src="photography/MarieLouise/000030.JPG" className="mason-2 mason-item" alt="Marie Louise photo 5"></img>
+            <img src="photography/MarieLouise/000032.JPG" className="mason-2 mason-item" alt="Marie Louise photo 6"></img>
+          </div>
+          <img src="photography/MarieLouise/000035.JPG" className="mason-1 mason-item" alt="Marie Louise photo 4"></img>
       </div>
     },
   ];

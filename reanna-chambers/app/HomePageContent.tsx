@@ -7,6 +7,7 @@ import HomeCardAnimation2 from "./components/Cards/HomeCardAnimation2";
 import PlayingCardFormat from "./components/Cards/PlayingCardFormat";
 import $ from 'jquery';
 import BigCard from "./components/Cards/BigCard";
+import Image from "next/image";
 
 export default function HomePageContent() {
   const [isExpanded, setIsExpanded] = useState(false);
@@ -74,7 +75,8 @@ export default function HomePageContent() {
       <div id="marqueeWrapper">
         <WelcomeMarquee items={['Welcome!', 'Welcome!', 'Welcome!', 'Welcome!', 'Welcome!', 'Welcome!', 'Welcome!', 'Welcome!', 'Welcome!', 'Welcome!', 'Welcome!', 'Welcome!', 'Welcome!', 'Welcome!', 'Welcome!']} />
       </div>
-      <div className="hero-wrapper flex-center-center flex-column">
+
+      {/* <div className="hero-wrapper flex-center-center flex-column">
        
         <div className="logo-wrapper flex-center-center no-flex-grow flex-column">
           <Logo homepageLogo={true}></Logo>
@@ -86,6 +88,10 @@ export default function HomePageContent() {
           <h2 className="black-text-glow palace-regular" style={{fontSize: '36px', lineHeight: '40px'}}><i className="palace-italic">photog<span className="aalt"><i>r</i></span>aphy</i></h2>
           <h2 className="black-text-glow palace-regular and-more" style={{fontSize: '36px', lineHeight: '40px', marginTop: '10px'}}><i>&amp; MORE</i></h2>
         </div>
+      </div> */}
+
+      <div className="flex-center-center hero-wrapper">
+        <Image src="/dice.svg" height={200} width={200} alt="dice logo" style={{width: '80%'}}/>
       </div>
 
       <div className="animation-desktop">
