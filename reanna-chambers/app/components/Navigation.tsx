@@ -29,7 +29,9 @@ export default function Navigation() {
 
       {/* Center Logo */}
       {/* <Logo></Logo> */}
-      <Link className='hover' href="/"><Image src="/dice.svg" height={100} width={100} alt="dice logo"/></Link>
+      <Link className='hover' href="/">
+        <Image src="/glowy-dice.png" height={100} width={150} style={{minWidth: '100px', height: 'auto'}} alt="dice logo"/>
+      </Link>
 
       {/* Right Side Links */}
       <div className="flex-center-spacebetween links-right">

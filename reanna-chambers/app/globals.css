@@ -170,6 +170,7 @@ nav {padding: 0 10px; position: absolute; top: 0; left: 0; width: 99vw; }
 .homepage-logo {width: 80vw; max-width: 700px!important;}
 .nav-logo {width: 100%; max-width: 500px; }
 
+
 @media screen and (max-width: 800px) {
   .homepage-logo {min-width: 90vw;}
   .homepage-description-text {font-size: 36px; line-height: 40px;}
@@ -236,7 +237,8 @@ nav {padding: 0 10px; position: absolute; top: 0; left: 0; width: 99vw; }
 /* Homepage */
 #Home { overflow: hidden; max-height: 100vh; max-width: 100vw; }
 .hero-wrapper > * {opacity: 0;}
-.hero-wrapper {max-width: 100vw; height: 60vh; min-height: 480px;}
+
+.hero-wrapper {max-width: 100vw; height: 60vh; min-height: 480px; }
 .logo-hero {width: 100%; height: 40%; }
 .description-hero {width: 100%; height: 30%;  text-align: right;}
 .noise-overlay {background-image: url('/noise.png'); background-size: 100%;}

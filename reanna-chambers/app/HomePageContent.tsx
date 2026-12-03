@@ -91,7 +91,7 @@ export default function HomePageContent() {
       </div> */}
 
       <div className="flex-center-center hero-wrapper">
-        <Image src="/dice.svg" height={200} width={200} alt="dice logo" style={{width: '80%'}}/>
+        <Image src="/glowy-dice.png" height={248} width={376} alt="dice logo"/>
       </div>
 
       <div className="animation-desktop">
