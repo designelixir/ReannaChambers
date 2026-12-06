@@ -6,7 +6,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
   
   export const photoCards: ProjectData[] = [
     {
-      id: "card1",
+      id: "card0",
       title: "Itzcalli Marie",
       mainImage: "photography/ItzcalliMarie/ItzcalliMarie-3.jpg",
       className: "tall-card",
@@ -29,7 +29,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       </div>
     },
     {
-      id: "card2",
+      id: "card1",
       title: "Anna Atkinson",
       subtitle: "Anna Jean Kos",
       mainImage: "photography/AnnaJeanKos/AJKcaves-27.jpg",
@@ -56,7 +56,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       </div>
     },
     {
-      id: "card3",
+      id: "card2",
       title: "Darling Rooftop NYC",
       mainImage: "photography/DarlingRooftop/Darling-34.jpg",
       className: "tall-card",
@@ -79,7 +79,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       </div>
     },
     {
-      id: "card4",
+      id: "card3",
       title: "Estelle Ines",
       subtitle: "Towa & Janessa Leone",
       mainImage: "photography/EstelleInes/Towa-43.jpg",
@@ -110,9 +110,11 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       </div>
     },
     {
-      id: "card5",
-      title: <span id="GeminiSetTitle">Brennan &amp; Danielle</span>,
-      subtitle: <span id="GeminiSetSubtitle">The Gemini Set</span>,
+      id: "card4",
+      title: "Brennan & Danielle",
+      subtitle: "The Gemini Set",
+      innerTitle: "The Gemini Set",
+      innerSubtitle: "Brennan Alexa and Danielle McCleave",
       description: <div>
 
         <h3>The Gemini Set, a collaboration between Goodluckbuck and Anna Jean Kos.</h3>
@@ -144,7 +146,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       </div>
     },
     {
-      id: "card6",
+      id: "card5",
       title: "Kaia Soul",
       subtitle: "The Queen Has Risen",
       description: 
@@ -176,7 +178,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
     },
     
     {
-      id: "card7",
+      id: "card6",
       title: "Monet Cheung",
       mainImage: "photography/MonetCheung/Monet-36.jpg",
       className: "tall-card",
@@ -194,7 +196,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       </div>
     },
     {
-      id: "card8",
+      id: "card7",
       title: "The Kaimana Beach Hotel",
       mainImage: "photography/KaimanaBeachHotel/KaimanaBeachDigis-36.jpg",
       className: "tall-card",
@@ -224,7 +226,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       </div>
     },
     {
-      id: "card9",
+      id: "card8",
       title: "Nani Welch Keli'iho'omalu",
       subtitle: 'M3N3HUN3',
       mainImage: "photography/NaniWelch/NaniWelch-10.jpg",
@@ -244,7 +246,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       </div>
     },
     {
-      id: "card10",
+      id: "card9",
       title: "Pono Collective Coffee",
       subtitle: 'El Salvador / Guatemala Event',
       mainImage: "photography/PonoCollective/PonoCollective-19.jpg",
@@ -285,7 +287,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       
     },
     {
-      id: "card11",
+      id: "card10",
       title: "Sydney Malia Walker",
       subtitle: 'Azure Co',
       mainImage: "photography/TowaClothing/Azure-16.jpg",
@@ -313,7 +315,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       </>
     },
     {
-      id: "card12",
+      id: "card11",
       title: "The Wayfinder Hotel",
       subtitle: 'Waikiki',
       mainImage: "photography/WayfinderHotel/Wayfinder-5.jpg",
@@ -349,7 +351,7 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       </div>
     },
     {
-      id: "card13",
+      id: "card12",
       title: "Zeke Lau",
       subtitle: 'Avva Brand',
       description: 
@@ -416,36 +418,37 @@ import { ProjectData } from "../components/Cards/ProjectCard";
       </div>
     },
     {
-      id: "card14",
+      id: "card13",
       title: "NFTEA",
       subtitle: 'Foundation Collection',
       description: 
       <>
         <a href="https://foundation.app/collection/tea" target="_blank" className="modern-font black-text">Shop the Foundation NFT Collection</a>
       </>,
-      mainImage: "photography/NFTEA/NFTEA-2.JPG",
+      mainImage: "photography/NFTEA/NFTEA-2.jpg",
       className: "tall-card",
       columnLayout: 
       <div className="mason-grid">
         <img src="photography/NFTEA/NFTEA-6.jpg" className="mason-1 mason-item" alt="NFTEA Photo 6"/>
-        <img src="photography/NFTEA/NFTEA-1.JPG" className="mason-1 mason-item" alt="NFTEA Photo 1"/>
+        <img src="photography/NFTEA/NFTEA-1.jpg" className="mason-1 mason-item" alt="NFTEA Photo 1"/>
         <div className="mason-inner-container">
             <div className="mason-50-container">
-              <img src="photography/NFTEA/NFTEA-2.JPG" className="mason-1 mason-item" alt="NFTEA Photo 2"/>
-              <img src="photography/NFTEA/NFTEA-3.JPG" className="mason-1 mason-item" alt="NFTEA Photo 3"/>
+              <img src="photography/NFTEA/NFTEA-2.jpg" className="mason-1 mason-item" alt="NFTEA Photo 2"/>
+              <img src="photography/NFTEA/NFTEA-3.jpg" className="mason-1 mason-item" alt="NFTEA Photo 3"/>
             </div>
             <div className="mason-50-container">
               <img src="photography/NFTEA/NFTEA-7.png" className="mason-1 mason-item" alt="NFTEA Photo 7"/>
-              <img src="photography/NFTEA/NFTEA-5.JPG" className="mason-1 mason-item" alt="NFTEA Photo 5"/>
+              <img src="photography/NFTEA/NFTEA-5.jpg" className="mason-1 mason-item" alt="NFTEA Photo 5"/>
             </div>
           </div>
-          <img src="photography/NFTEA/NFTEA-4.JPG" className="mason-1 mason-item" alt="NFTEA Photo 4"/>
+          <img src="photography/NFTEA/NFTEA-4.jpg" className="mason-1 mason-item" alt="NFTEA Photo 4"/>
       </div>
     },
     {
-      id: "card15",
+      id: "card14",
       title: "BLKCORAL",
       subtitle: 'American Savings Bank',
+      innerSubtitle: 'American Savings Bank Headquarters Honolulu, HI',
       description: 
       <>
         <div className="credits-section">
@@ -455,31 +458,31 @@ import { ProjectData } from "../components/Cards/ProjectCard";
         </div>
         <br></br>
       </>,
-      mainImage: "photography/BLKCORAL/BLKCORAL-2.JPG",
+      mainImage: "photography/BLKCORAL/BLKCORAL-2.jpg",
       className: "tall-card",
       columnLayout: 
       <div className="mason-grid">
-        <img src="photography/BLKCORAL/BLKCORAL-4.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
+        <img src="photography/BLKCORAL/BLKCORAL-4.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
         <div className="mason-inner-container">
           <div className="mason-50-container">
               <img src="photography/BLKCORAL/BLKCORAL-15.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
-              <img src="photography/BLKCORAL/BLKCORAL-7.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
-              <img src="photography/BLKCORAL/BLKCORAL-1.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
-              <img src="photography/BLKCORAL/BLKCORAL-8.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
-              <img src="photography/BLKCORAL/BLKCORAL-16.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
-              <img src="photography/BLKCORAL/BLKCORAL-14.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
-              <img src="photography/BLKCORAL/BLKCORAL-10.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
+              <img src="photography/BLKCORAL/BLKCORAL-7.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
+              <img src="photography/BLKCORAL/BLKCORAL-1.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
+              <img src="photography/BLKCORAL/BLKCORAL-8.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
+              <img src="photography/BLKCORAL/BLKCORAL-16.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
+              <img src="photography/BLKCORAL/BLKCORAL-14.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
+              <img src="photography/BLKCORAL/BLKCORAL-10.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
               <img src="photography/BLKCORAL/BLKCORAL-19.jpeg" className="mason-1 mason-item" alt="BLKCORAL Photo"/>
           </div>
           <div className="mason-50-container">
-            <img src="photography/BLKCORAL/BLKCORAL-6.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo 6"/>
-            <img src="photography/BLKCORAL/BLKCORAL-13.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo 13"/>
-            <img src="photography/BLKCORAL/BLKCORAL-5.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo 5"/>
-            <img src="photography/BLKCORAL/BLKCORAL-12.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo 12"/>
-            <img src="photography/BLKCORAL/BLKCORAL-2.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo 2"/>
-            <img src="photography/BLKCORAL/BLKCORAL-9.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo 9"/>
-            <img src="photography/BLKCORAL/BLKCORAL-11.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo 11"/>
-            <img src="photography/BLKCORAL/BLKCORAL-3.JPG" className="mason-1 mason-item" alt="BLKCORAL Photo 3"/> 
+            <img src="photography/BLKCORAL/BLKCORAL-6.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo 6"/>
+            <img src="photography/BLKCORAL/BLKCORAL-13.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo 13"/>
+            <img src="photography/BLKCORAL/BLKCORAL-5.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo 5"/>
+            <img src="photography/BLKCORAL/BLKCORAL-12.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo 12"/>
+            <img src="photography/BLKCORAL/BLKCORAL-2.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo 2"/>
+            <img src="photography/BLKCORAL/BLKCORAL-9.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo 9"/>
+            <img src="photography/BLKCORAL/BLKCORAL-11.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo 11"/>
+            <img src="photography/BLKCORAL/BLKCORAL-3.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo 3"/> 
             <img src="photography/BLKCORAL/BLKCORAL-17.jpeg" className="mason-1 mason-item" alt="BLKCORAL Photo 17"/>
           </div>
         </div>
@@ -488,93 +491,93 @@ import { ProjectData } from "../components/Cards/ProjectCard";
         <img src="photography/BLKCORAL/BLKCORAL-18.jpg" className="mason-1 mason-item" alt="BLKCORAL Photo 18"/>
       </div>
     },
+    // {
+    //   id: "card16",
+    //   title: "murals",
+    //   subtitle: "Installation BTS",
+    //   description: 
+    //   <>
+    //     <div className="credits">
+    //       <p><strong>Muralists:</strong></p>
+    //       <p><span className="custom-symbol-font icon-flower bullet"></span> <strong>Kamea Hadar:</strong> &quot;Eve&quot; Ala Moana, HI</p>
+    //       <p><span className="custom-symbol-font icon-flower bullet"></span> <strong>Cory Kamehanaokala, Kamea Hadar:</strong> Hyatt Hotel Waikiki, HI</p>
+    //       <p><span className="custom-symbol-font icon-flower bullet"></span> <strong>Chanel Tanaka:</strong> Kaka&apos;ako, HI</p>
+    //       <p><span className="custom-symbol-font icon-flower bullet"></span> <strong>Kamea Hadar:</strong> Kaka&apos;ako, HI</p>
+    //       <p><span className="custom-symbol-font icon-flower bullet"></span> <strong>Kamea Hadar, Denim McNeil:</strong> &quot;Hina&quot; Aiea, HI</p>
+    //     </div>
+    //   </>
+    //     ,
+    //   mainImage: "photography/Murals/Murals-1.jpg",
+    //   className: "tall-card",
+    //   columnLayout: 
+    //   <div className="mason-grid">
+    //     <div className="mason-inner-container">
+    //       <div className="mason-50-container">
+    //         <img src="photography/Murals/Murals-1.jpg" className="mason-1 mason-item" alt="Murals Photo 1"/>
+    //         <img src="photography/Murals/Murals-4.jpg" className="mason-1 mason-item" alt="Murals Photo 4"/>
+    //         <img src="photography/Murals/Murals-7.jpg" className="mason-1 mason-item" alt="Murals Photo 7"/>
+    //         <img src="photography/Murals/Murals-9.jpg" className="mason-1 mason-item" alt="Murals Photo 9"/>
+    //         <img src="photography/Murals/Murals-16.jpg" className="mason-1 mason-item" alt="Murals Photo 16"/>
+    //         <img src="photography/Murals/Murals-17.jpg" className="mason-1 mason-item" alt="Murals Photo 17"/>
+    //         <img src="photography/Murals/Murals-18.jpg" className="mason-1 mason-item" alt="Murals Photo 18"/>
+    //         <img src="photography/Murals/Murals-19.jpg" className="mason-1 mason-item" alt="Murals Photo 19"/>
+    //         <img src="photography/Murals/Murals-20.jpg" className="mason-1 mason-item" alt="Murals Photo 20"/>
+    //         <img src="photography/Murals/Murals-21.jpg" className="mason-1 mason-item" alt="Murals Photo 21"/>
+    //         <img src="photography/Murals/Murals-22.jpg" className="mason-1 mason-item" alt="Murals Photo 22"/>
+    //         <img src="photography/Murals/Murals-23.jpg" className="mason-1 mason-item" alt="Murals Photo 23"/>
+    //       </div>
+    //       <div className="mason-50-container">
+    //       <img src="photography/Murals/Murals-2.jpg" className="mason-1 mason-item" alt="Murals Photo 2"/>
+    //       <img src="photography/Murals/Murals-3.jpg" className="mason-1 mason-item" alt="Murals Photo 3"/>
+    //       <img src="photography/Murals/Murals-5.jpg" className="mason-1 mason-item" alt="Murals Photo 5"/>
+    //       <img src="photography/Murals/Murals-6.jpg" className="mason-1 mason-item" alt="Murals Photo 6"/>
+    //       <img src="photography/Murals/Murals-8.jpg" className="mason-1 mason-item" alt="Murals Photo 8"/>
+    //       <img src="photography/Murals/Murals-10.jpg" className="mason-1 mason-item" alt="Murals Photo 10"/>
+    //       <img src="photography/Murals/Murals-11.jpg" className="mason-1 mason-item" alt="Murals Photo 11"/>
+    //       <img src="photography/Murals/Murals-12.jpg" className="mason-1 mason-item" alt="Murals Photo 12"/>
+    //       <img src="photography/Murals/Murals-13.jpg" className="mason-1 mason-item" alt="Murals Photo 13"/>
+    //       <img src="photography/Murals/Murals-14.jpg" className="mason-1 mason-item" alt="Murals Photo 14"/>
+    //       <img src="photography/Murals/Murals-15.jpg" className="mason-1 mason-item" alt="Murals Photo 15"/>
+    //       <img src="photography/Murals/Murals-27.jpg" className="mason-1 mason-item" alt="Murals Photo 27"/>
+    //       <img src="photography/Murals/Murals-26.jpg" className="mason-1 mason-item" alt="Murals Photo 26"/>
+    //       <img src="photography/Murals/Murals-25.jpg" className="mason-1 mason-item" alt="Murals Photo 25"/>
+    //       <img src="photography/Murals/Murals-24.jpg" className="mason-1 mason-item" alt="Murals Photo 24"/>
+    //       </div>
+    //     </div>
+    //   </div>
+    // },
     {
-      id: "card16",
-      title: "murals",
-      subtitle: "Installation BTS",
-      description: 
-      <>
-        <div className="credits">
-          <p><strong>Muralists:</strong></p>
-          <p><span className="custom-symbol-font icon-flower bullet"></span> <strong>Kamea Hadar:</strong> &quot;Eve&quot; Ala Moana, HI</p>
-          <p><span className="custom-symbol-font icon-flower bullet"></span> <strong>Cory Kamehanaokala, Kamea Hadar:</strong> Hyatt Hotel Waikiki, HI</p>
-          <p><span className="custom-symbol-font icon-flower bullet"></span> <strong>Chanel Tanaka:</strong> Kaka&apos;ako, HI</p>
-          <p><span className="custom-symbol-font icon-flower bullet"></span> <strong>Kamea Hadar:</strong> Kaka&apos;ako, HI</p>
-          <p><span className="custom-symbol-font icon-flower bullet"></span> <strong>Kamea Hadar, Denim McNeil:</strong> &quot;Hina&quot; Aiea, HI</p>
-        </div>
-      </>
-        ,
-      mainImage: "photography/Murals/Murals-1.jpg",
-      className: "tall-card",
-      columnLayout: 
-      <div className="mason-grid">
-        <div className="mason-inner-container">
-          <div className="mason-50-container">
-            <img src="photography/Murals/Murals-1.jpg" className="mason-1 mason-item" alt="Murals Photo 1"/>
-            <img src="photography/Murals/Murals-4.jpg" className="mason-1 mason-item" alt="Murals Photo 4"/>
-            <img src="photography/Murals/Murals-7.jpg" className="mason-1 mason-item" alt="Murals Photo 7"/>
-            <img src="photography/Murals/Murals-9.jpg" className="mason-1 mason-item" alt="Murals Photo 9"/>
-            <img src="photography/Murals/Murals-16.jpg" className="mason-1 mason-item" alt="Murals Photo 16"/>
-            <img src="photography/Murals/Murals-17.jpg" className="mason-1 mason-item" alt="Murals Photo 17"/>
-            <img src="photography/Murals/Murals-18.jpg" className="mason-1 mason-item" alt="Murals Photo 18"/>
-            <img src="photography/Murals/Murals-19.jpg" className="mason-1 mason-item" alt="Murals Photo 19"/>
-            <img src="photography/Murals/Murals-20.jpg" className="mason-1 mason-item" alt="Murals Photo 20"/>
-            <img src="photography/Murals/Murals-21.jpg" className="mason-1 mason-item" alt="Murals Photo 21"/>
-            <img src="photography/Murals/Murals-22.jpg" className="mason-1 mason-item" alt="Murals Photo 22"/>
-            <img src="photography/Murals/Murals-23.jpg" className="mason-1 mason-item" alt="Murals Photo 23"/>
-          </div>
-          <div className="mason-50-container">
-          <img src="photography/Murals/Murals-2.jpg" className="mason-1 mason-item" alt="Murals Photo 2"/>
-          <img src="photography/Murals/Murals-3.jpg" className="mason-1 mason-item" alt="Murals Photo 3"/>
-          <img src="photography/Murals/Murals-5.jpg" className="mason-1 mason-item" alt="Murals Photo 5"/>
-          <img src="photography/Murals/Murals-6.jpg" className="mason-1 mason-item" alt="Murals Photo 6"/>
-          <img src="photography/Murals/Murals-8.jpg" className="mason-1 mason-item" alt="Murals Photo 8"/>
-          <img src="photography/Murals/Murals-10.jpg" className="mason-1 mason-item" alt="Murals Photo 10"/>
-          <img src="photography/Murals/Murals-11.jpg" className="mason-1 mason-item" alt="Murals Photo 11"/>
-          <img src="photography/Murals/Murals-12.jpg" className="mason-1 mason-item" alt="Murals Photo 12"/>
-          <img src="photography/Murals/Murals-13.jpg" className="mason-1 mason-item" alt="Murals Photo 13"/>
-          <img src="photography/Murals/Murals-14.jpg" className="mason-1 mason-item" alt="Murals Photo 14"/>
-          <img src="photography/Murals/Murals-15.jpg" className="mason-1 mason-item" alt="Murals Photo 15"/>
-          <img src="photography/Murals/Murals-27.jpg" className="mason-1 mason-item" alt="Murals Photo 27"/>
-          <img src="photography/Murals/Murals-26.jpg" className="mason-1 mason-item" alt="Murals Photo 26"/>
-          <img src="photography/Murals/Murals-25.jpg" className="mason-1 mason-item" alt="Murals Photo 25"/>
-          <img src="photography/Murals/Murals-24.jpg" className="mason-1 mason-item" alt="Murals Photo 24"/>
-          </div>
-        </div>
-      </div>
-    },
-    {
-      id: "card17",
+      id: "card15",
       title: "Marie Louise",
-      mainImage: "photography/MarieLouise/Marie.JPG",
+      mainImage: "photography/MarieLouise/Marie.jpg",
       className: "wide-card",
       columnLayout:
       <div className="mason-grid">
-          <img src="photography/MarieLouise/Marie.JPG" className="mason-1 mason-item" alt="Marie Louise main photo"></img>
+          <img src="photography/MarieLouise/Marie.jpg" className="mason-1 mason-item" alt="Marie Louise main photo"></img>
           <div className="mason-inner-container">
-            <img src="photography/MarieLouise/000008.JPG" className="mason-2 mason-item" alt="Marie Louise photo 2"></img>
-            <img src="photography/MarieLouise/000009.JPG" className="mason-2 mason-item" alt="Marie Louise photo 3"></img>
+            <img src="photography/MarieLouise/000008.jpg" className="mason-2 mason-item" alt="Marie Louise photo 2"></img>
+            <img src="photography/MarieLouise/000009.jpg" className="mason-2 mason-item" alt="Marie Louise photo 3"></img>
           </div>
-          <img src="photography/MarieLouise/000010.JPG" className="mason-1 mason-item" alt="Marie Louise photo 4"></img>
+          <img src="photography/MarieLouise/000010.jpg" className="mason-1 mason-item" alt="Marie Louise photo 4"></img>
           <div className="mason-inner-container">
-            <img src="photography/MarieLouise/000021.JPG" className="mason-2 mason-item" alt="Marie Louise photo 5"></img>
-            <img src="photography/MarieLouise/000013.JPG" className="mason-2 mason-item" alt="Marie Louise photo 6"></img>
+            <img src="photography/MarieLouise/000021.jpg" className="mason-2 mason-item" alt="Marie Louise photo 5"></img>
+            <img src="photography/MarieLouise/000013.jpg" className="mason-2 mason-item" alt="Marie Louise photo 6"></img>
           </div>
-          <img src="photography/MarieLouise/000014.JPG" className="mason-1 mason-item" alt="Marie Louise photo 4"></img>
+          <img src="photography/MarieLouise/000014.jpg" className="mason-1 mason-item" alt="Marie Louise photo 4"></img>
           <div className="mason-inner-container">
-            <img src="photography/MarieLouise/000016.JPG" className="mason-2 mason-item" alt="Marie Louise photo 5"></img>
-            <img src="photography/MarieLouise/000011.JPG" className="mason-2 mason-item" alt="Marie Louise photo 6"></img>
+            <img src="photography/MarieLouise/000016.jpg" className="mason-2 mason-item" alt="Marie Louise photo 5"></img>
+            <img src="photography/MarieLouise/000011.jpg" className="mason-2 mason-item" alt="Marie Louise photo 6"></img>
           </div>
           <div className="mason-inner-container">
-            <img src="photography/MarieLouise/000023.JPG" className="mason-2 mason-item" alt="Marie Louise photo 5"></img>
-            <img src="photography/MarieLouise/000024.JPG" className="mason-2 mason-item" alt="Marie Louise photo 6"></img>
+            <img src="photography/MarieLouise/000023.jpg" className="mason-2 mason-item" alt="Marie Louise photo 5"></img>
+            <img src="photography/MarieLouise/000024.jpg" className="mason-2 mason-item" alt="Marie Louise photo 6"></img>
           </div>
-          <img src="photography/MarieLouise/000025.JPG" className="mason-1 mason-item" alt="Marie Louise photo 4"></img>
+          <img src="photography/MarieLouise/000025.jpg" className="mason-1 mason-item" alt="Marie Louise photo 4"></img>
           <div className="mason-inner-container">
-            <img src="photography/MarieLouise/000030.JPG" className="mason-2 mason-item" alt="Marie Louise photo 5"></img>
-            <img src="photography/MarieLouise/000032.JPG" className="mason-2 mason-item" alt="Marie Louise photo 6"></img>
+            <img src="photography/MarieLouise/000030.jpg" className="mason-2 mason-item" alt="Marie Louise photo 5"></img>
+            <img src="photography/MarieLouise/000032.jpg" className="mason-2 mason-item" alt="Marie Louise photo 6"></img>
           </div>
-          <img src="photography/MarieLouise/000035.JPG" className="mason-1 mason-item" alt="Marie Louise photo 4"></img>
+          <img src="photography/MarieLouise/000035.jpg" className="mason-1 mason-item" alt="Marie Louise photo 4"></img>
       </div>
     },
   ];

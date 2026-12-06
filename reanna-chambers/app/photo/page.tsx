@@ -32,7 +32,7 @@ export default function PhotoPage() {
               photoCards[9],
               photoCards[1],
               photoCards[0],
-              photoCards[16],
+              
             ]} column3Cards={[
               photoCards[2],
               photoCards[10],

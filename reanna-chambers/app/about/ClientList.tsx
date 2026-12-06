@@ -8,7 +8,7 @@ const categories = [
   {categoryName: 'all', categoryDisplay: 'SHOW ALL'}, 
   {categoryName: 'fashion', categoryDisplay: 'FASHION'}, 
   {categoryName: 'art', categoryDisplay: 'ART'}, 
-  {categoryName: 'hotel', categoryDisplay: 'TRAVEL'},
+  {categoryName: 'travel', categoryDisplay: 'TRAVEL'},
   {categoryName: 'food', categoryDisplay: 'F&B'}, 
   {categoryName: 'other', categoryDisplay: 'OTHER'}
 ];

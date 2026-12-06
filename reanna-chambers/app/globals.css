@@ -201,6 +201,7 @@ nav {padding: 0 10px; position: absolute; top: 0; left: 0; width: 99vw; }
 .left-60 {width: 60%; padding: 50px 0;}
 .left-40 {width: 40%;}
 #socialIcons {margin-top: 50px;}
+#artExhibitionsList p {margin-bottom: 10px;}
 @media screen and (max-width: 850px) {
     .left-60 {width: 100%; padding: 25px 0;}
     .split-section {flex-direction: column;}

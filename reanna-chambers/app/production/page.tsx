@@ -27,16 +27,16 @@ export default function ProductionPage() {
           productionCards[10],
           productionCards[3],
           productionCards[7],
-          productionCards[13],
-          productionCards[17]]
+          productionCards[13]
+        ]
         } column2Cards={[
-          productionCards[11],
-          productionCards[1],
           productionCards[4],
+          productionCards[1],
           productionCards[6],
           productionCards[9],
           productionCards[15],
           productionCards[16],
+          productionCards[17]
           
         ]} column3Cards={[
           productionCards[2],

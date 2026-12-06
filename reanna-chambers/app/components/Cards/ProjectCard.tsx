@@ -19,8 +19,14 @@ export interface ImageData {
 
 export interface ProjectData {
   id?: string;
+  // title / subtitle: shown on the thumbnail (before the card is opened),
+  // and also inside the opened card unless an inner value is set.
   title: ReactNode;
   subtitle?: ReactNode;
+  // innerTitle / innerSubtitle: shown only inside the opened card.
+  // Leave out to use title / subtitle. Set innerSubtitle to "" to hide it.
+  innerTitle?: string;
+  innerSubtitle?: string;
   description?: ReactNode;
   mainImage: string;
   imagesAndCaptions?: ImageData[];
@@ -46,11 +52,16 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ projectData, onClick }) => {
     id = '',
     title,
     subtitle,
+    innerTitle,
+    innerSubtitle,
     description,
     mainImage,
     columnLayout,
     className = '',
   } = projectData;
+
+  const innerTitleText = innerTitle ?? title;
+  const innerSubtitleText = innerSubtitle ?? subtitle;
 
   const cardRef = useRef<HTMLDivElement>(null);
   const frontContentRef = useRef<HTMLDivElement>(null);
@@ -118,9 +129,9 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ projectData, onClick }) => {
             <div className="front-content-wrapper"  >
             <div className="card-header-wrapper flex-center-spacebetween full-width">
                   <div className='flex-start-start flex-column'>
-                    <h1 className="black-text card-header-title"><i>{title}</i></h1>
-                    {subtitle && 
-                      <h2 className='modern-font card-header-subtitle'><strong>{subtitle}</strong></h2>
+                    <h1 className="black-text card-header-title"><i>{innerTitleText}</i></h1>
+                    {innerSubtitleText &&
+                      <h2 className='modern-font card-header-subtitle'><strong>{innerSubtitleText}</strong></h2>
                     }
                   </div>
                   <button className="close-button hover" onClick={handleClick}>X</button>

@@ -48,8 +48,22 @@ export default function Cursor() {
       <div ref={cursorInnerRef} className="cursor2"></div>
 
       <style jsx global>{`
-        * {
-          cursor: none;
+        /* Custom cursor only on devices with a mouse/trackpad.
+           Phones and tablets (touch) keep their normal behavior. */
+        .cursor,
+        .cursor2 {
+          display: none;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+          * {
+            cursor: none;
+          }
+
+          .cursor,
+          .cursor2 {
+            display: block;
+          }
         }
 
         .cursor {
